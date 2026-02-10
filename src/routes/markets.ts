@@ -1,6 +1,6 @@
 import { OpenAPIHono, createRoute } from '@hono/zod-openapi';
-import { MarketsQuerySchema, MarketsResponseSchema } from '../schemas/market';
-import { aggregateMarkets, getTopMovers } from '../services/market-aggregator';
+import { MarketsQuerySchema, MarketsResponseSchema } from '../schemas/market.js';
+import { aggregateMarkets, getTopMovers } from '../services/market-aggregator.js';
 
 const marketsRoute = createRoute({
   method: 'get',
